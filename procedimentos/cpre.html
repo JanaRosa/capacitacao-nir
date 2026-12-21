@@ -1,73 +1,101 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Solicitação de CPRE | CAPACITA NIR</title>
-<link rel="stylesheet" href="../assets/css/padrao-global.css"><link rel="stylesheet" href="../assets/css/procedimentos-padrao.css">
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b3d68">
+<title>CPRE | CAPACITA NIR — HEGV</title>
 <style>
-body{margin:0;background:#f3f7fb;color:#18344c;font:16px/1.55 Arial,sans-serif}
-header{background:linear-gradient(120deg,#082f55,#087d83);color:#fff;padding:26px max(18px,calc((100% - 1000px)/2)) 34px}
-main{max-width:1000px;margin:auto;padding:18px}
-.back,.btn{display:inline-block;padding:10px 14px;border-radius:9px;text-decoration:none;font-weight:bold}
-.back{color:#fff;border:1px solid #ffffff70}.btn{background:#0b4770;color:#fff}.secondary{background:#e7f5f3;color:#075f59;border:1px solid #bce5df}
-.panel{background:#fff;border:1px solid #dce7f0;border-radius:16px;padding:22px;margin:18px 0}
-h1{font-size:clamp(28px,5vw,42px);margin:8px 0}h2{color:#0b3155;margin-top:0}
-.lead{background:#e6f3fa;border-radius:13px;padding:17px}
-.alert{background:#b5122b;color:#fff;text-align:center;padding:15px;border-radius:14px;font-size:clamp(20px,3vw,28px);font-weight:800;margin:18px 0}
-.columns{display:grid;grid-template-columns:1.08fr .92fr;gap:16px}
-.doc,.step{background:#f5fafc;border:1px solid #dce7f0;border-radius:12px;padding:14px;margin:10px 0}
-.doc strong,.step strong{color:#0b4770}
-.number{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#07877f;color:#fff;font-weight:bold;margin-right:8px}
-.steps{display:grid;gap:10px}
-.note{background:#fff7e8;border-left:4px solid #d58a2d;padding:13px;border-radius:8px}
-.checklist{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
-.checkrow{display:flex;gap:10px;align-items:flex-start;padding:10px;border-bottom:1px solid #e3ecef}
-.checkrow input{width:19px;height:19px;accent-color:#078b87;flex:0 0 auto}
-.checkrow input:checked+span{text-decoration:line-through;color:#71858c}
-.resource{border:1px dashed #b8cbd7;border-radius:12px;padding:14px;background:#fbfdfe;margin:10px 0}
-.resource small{display:block;color:#61758a;margin:6px 0}
-footer{text-align:center;color:#61758a;padding:20px;font-size:13px}
-@media(max-width:680px){.columns,.checklist{grid-template-columns:1fr}.panel{padding:15px}}
-</style></head><body>
-<header><a class="back" href="../index.html#procedureCardsSection">← Voltar ao portal</a><p>CAPACITA NIR • NIR 360 • HEGV</p><h1>🩺 Solicitação de CPRE</h1><p>Colangiopancreatografia Retrógrada Endoscópica</p></header>
+:root{--navy:#0b3155;--blue:#1269a7;--teal:#0b847b;--ink:#18344c;--muted:#61758a;--line:#dce7f0}
+*{box-sizing:border-box}body{margin:0;background:#f3f7fb;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.55}
+header{background:linear-gradient(120deg,#0b3155,#1269a7);color:#fff;padding:24px 20px 32px}.top{max-width:1100px;margin:auto}
+.back{display:inline-block;color:#fff;text-decoration:none;border:1px solid #ffffff70;border-radius:9px;padding:8px 12px;font-size:14px}
+.kicker{margin:24px 0 6px;color:#bfe8f0;text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:bold}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:0 0 10px}.subtitle{max-width:760px;color:#e4f2fb;margin:0}
+main{max-width:1100px;margin:-16px auto 0;padding:0 18px 40px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0;box-shadow:0 6px 20px #173b5709}
+h2{font-size:21px;margin:0 0 12px;color:var(--navy)}h3{font-size:16px;margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.action{display:flex;flex-direction:column;align-items:flex-start;gap:9px;border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font-weight:bold;border-radius:9px;padding:11px 14px;background:var(--blue);color:#fff}
+.btn.secondary{background:#e7f5f3;color:#075f59;border:1px solid #bce5df}
+.preview{display:block;width:100%;height:min(92vh,1100px);min-height:700px;border:1px solid var(--line);border-radius:12px;background:#f7fafc}
+.small{font-size:13px;color:var(--muted)}.note{background:#fff7e8;border-left:4px solid #d58a2d;border-radius:8px;padding:13px 15px;color:#704518}
+.lead{background:#e6f3fa;border-radius:12px;padding:16px;margin-bottom:15px}
+.alert{background:#b5122b;color:#fff;text-align:center;padding:15px;border-radius:12px;font-size:clamp(18px,3vw,25px);font-weight:800;margin:16px 0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;counter-reset:step}
+.step{border:1px solid var(--line);border-radius:11px;padding:14px;background:#fbfdff}
+.step:before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#dff4f1;color:#086d65;font-weight:bold;margin-bottom:9px}
+.checklist-items{display:grid;border:1px solid #cde6e3;border-radius:12px;overflow:hidden}
+.check-row{display:flex;gap:12px;align-items:flex-start;padding:13px 15px;border-bottom:1px solid #e1ecee;background:#fbfefe;font-size:14px}
+.check-row:last-child{border-bottom:0}.check-row input{width:20px;height:20px;flex:0 0 auto;accent-color:#078b87;margin:1px 0 0}
+.check-row input:checked+span{text-decoration:line-through;color:#71858c}
+.check-progress{font-size:13px;color:#61758a;margin:10px 0}
+.check-reset{border:1px solid #b9d8d4;background:#fff;color:#08766e;border-radius:9px;padding:8px 12px;font-weight:700;cursor:pointer}
+.form-preview{border:1px dashed #b8cbd7;border-radius:12px;padding:15px;background:#fbfdfe;margin:12px 0}
+.form-preview p{margin:5px 0;color:var(--muted);font-size:13px}
+footer{text-align:center;padding:20px;color:var(--muted);font-size:13px}
+@media(max-width:700px){.grid,.steps{grid-template-columns:1fr}main{padding:0 12px 28px}.panel{padding:16px}.preview{min-height:560px;height:80vh}}
+</style>
+<link rel="stylesheet" href="../assets/css/padrao-global.css">
+<link rel="stylesheet" href="../assets/css/procedimentos-padrao.css">
+</head>
+<body>
+<header><div class="top"><a class="back" href="../index.html#procedureCardsSection">← Voltar ao Portal CAPACITA NIR</a>
+<p class="kicker">Portal NIR 360 • HEGV • Regulação • CPRE</p><h1>🩺 Solicitação de CPRE</h1>
+<p class="subtitle">Orientações, formulários e conferência da documentação para solicitação de Colangiopancreatografia Retrógrada Endoscópica.</p></div></header>
 <main>
-<section class="panel"><div class="lead"><strong>O que é a CPRE?</strong><br>Exame endoscópico utilizado para diagnóstico e tratamento de alterações das vias biliares e pancreáticas, conforme indicação médica.</div>
+<section class="panel"><div class="lead"><strong>O que é a CPRE?</strong><br>Procedimento endoscópico utilizado para avaliação e tratamento de alterações das vias biliares e pancreáticas, conforme indicação médica.</div>
 <div class="alert">⚠️ A SOLICITAÇÃO NÃO É REALIZADA PELO SER.</div>
-<p><strong>Fluxo correto:</strong> a solicitação deve ser inserida no SISREG e encaminhada por e-mail à Central de Agendamento, junto com toda a documentação necessária. Depois, aguardar o retorno com o agendamento.</p></section>
-<div class="columns">
+<p><strong>Fluxo correto:</strong> inserir a solicitação no SISREG e encaminhar toda a documentação por e-mail à Central de Agendamento. Após o envio, acompanhar o retorno e aguardar a confirmação do agendamento.</p></section>
+
+<section class="panel"><h2>📌 Acesso rápido aos formulários</h2><p class="small">Os documentos serão apresentados nesta página para facilitar a conferência visual. Os links oficiais precisam ser vinculados para liberar a prévia e a abertura dos arquivos.</p>
+<div class="grid">
+<div class="action"><h3>1. Formulário de solicitação de CPRE</h3><span class="small">Modelo de solicitação do procedimento.</span></div>
+<div class="action"><h3>2. Laudo de Alto Custo/Especial</h3><span class="small">Laudo para solicitação/autorização de procedimento ambulatorial.</span></div>
+<div class="action"><h3>3. Termo de Consentimento Informado (TCI)</h3><span class="small">Documento de ciência e autorização, devidamente preenchido e assinado.</span></div>
+<div class="action"><h3>4. Exames e relatórios complementares</h3><span class="small">Relatório médico, exames laboratoriais recentes e laudos de imagem.</span></div>
+</div></section>
+
+<section class="panel"><h2>🖼️ Infográfico e formulários — visualização orientada</h2>
+<p class="small">A ideia é reunir o infográfico e as imagens/prévias dos formulários nesta mesma área, na ordem em que o usuário deverá conferir e preencher cada documento.</p>
+<div class="form-preview"><strong>Prévia 1 — Formulário de solicitação de CPRE</strong><p>O formulário aparecerá aqui, incorporado à página, assim que o link oficial for disponibilizado.</p></div>
+<div class="form-preview"><strong>Prévia 2 — Laudo de Alto Custo/Especial</strong><p>O documento aparecerá aqui para leitura e conferência antes de abrir o arquivo original.</p></div>
+<div class="form-preview"><strong>Prévia 3 — Termo de Consentimento Informado</strong><p>O termo aparecerá aqui para orientar o preenchimento e a assinatura.</p></div>
+<div class="note">Se a prévia não carregar por causa das permissões do Drive, o usuário terá um botão para abrir o documento em outra aba.</div>
+</section>
+
 <section class="panel"><h2>📄 Documentação necessária</h2>
-<div class="doc"><span class="number">1</span><strong>Relatório médico atualizado</strong><br>Com história clínica resumida, indicação do exame e justificativa médica.</div>
-<div class="doc"><span class="number">2</span><strong>Formulário de solicitação de CPRE</strong><br>Preenchido com os dados do paciente e informações clínicas.</div>
-<div class="doc"><span class="number">3</span><strong>Laudo para solicitação/autorização de procedimento ambulatorial de alto custo/especial</strong><br>Devidamente preenchido.</div>
-<div class="doc"><span class="number">4</span><strong>Exames laboratoriais recentes</strong><br>Com até 7 dias: hemograma, ureia, creatinina, amilase, lipase, BT, BD/BI, FA, TGO/TGP, Gama GT, TAP/INR, sódio e potássio.</div>
-<div class="doc"><span class="number">5</span><strong>Laudos/relatórios de exames de imagem</strong><br>TC e/ou RNM, conforme avaliação e indicação médica.</div>
-<div class="doc"><span class="number">6</span><strong>Termo de Consentimento Informado (TCI)</strong><br>Preenchido e assinado conforme o formulário, com identificação do paciente, data do exame, testemunha/responsável e médico solicitante.</div>
+<div class="form-preview"><strong>1. Relatório médico atualizado</strong><p>História clínica resumida, indicação do exame e justificativa médica.</p></div>
+<div class="form-preview"><strong>2. Formulário de solicitação de CPRE</strong><p>Preenchido com os dados do paciente e as informações clínicas necessárias.</p></div>
+<div class="form-preview"><strong>3. Laudo de Alto Custo/Especial</strong><p>Laudo para solicitação/autorização de procedimento ambulatorial de alto custo/especial, devidamente preenchido.</p></div>
+<div class="form-preview"><strong>4. Exames laboratoriais recentes — até 7 dias</strong><p>Hemograma, ureia, creatinina, amilase, lipase, BT, BD/BI, FA, TGO/TGP, Gama GT, TAP/INR, sódio e potássio.</p></div>
+<div class="form-preview"><strong>5. Laudos/relatórios de exames de imagem</strong><p>TC e/ou RNM, conforme avaliação e indicação médica.</p></div>
+<div class="form-preview"><strong>6. Termo de Consentimento Informado (TCI)</strong><p>Preenchido e assinado conforme o formulário, com identificação do paciente, data do exame, testemunha/responsável e médico solicitante.</p></div>
 </section>
-<section class="panel"><h2>🔄 Fluxo da solicitação</h2><div class="steps">
-<div class="step"><span class="number">1</span><strong>Conferir a documentação</strong><br>Reunir todos os formulários, relatórios e exames.</div>
-<div class="step"><span class="number">2</span><strong>Inserir no SISREG</strong><br>Registrar a solicitação no sistema.</div>
-<div class="step"><span class="number">3</span><strong>Enviar e-mail</strong><br>Encaminhar à Central de Agendamento, informando a solicitação e anexando os documentos.</div>
-<div class="step"><span class="number">4</span><strong>Aguardar agendamento</strong><br>Acompanhar o retorno/confirmação da Central de Agendamento.</div>
-</div><p class="note"><strong>Atenção:</strong> confira se os documentos estão completos, legíveis, atualizados e assinados quando aplicável. O envio do e-mail não significa que o exame já esteja agendado.</p></section>
-</div>
-<section class="panel"><h2>📎 Formulários para consulta e preenchimento</h2>
-<div class="resource"><strong>Formulário de solicitação de CPRE — SMS-Rio</strong><small>Modelo apresentado na referência encaminhada. Aguardando link público do arquivo para disponibilizar visualização e abertura.</small></div>
-<div class="resource"><strong>Laudo para solicitação/autorização de Alto Custo/Especial</strong><small>Arquivo PDF recebido nesta conversa. Aguardando link do Google Drive para publicação no portal.</small></div>
-<div class="resource"><strong>Termo de Consentimento Informado — CPRE</strong><small>Arquivo PDF recebido nesta conversa. Aguardando link do Google Drive para publicação no portal.</small></div>
-</section>
-<section class="panel"><h2>✅ Checklist de conferência</h2><div class="checklist" id="checklist">
-<label class="checkrow"><input type="checkbox"><span>Relatório médico atualizado, com história clínica e justificativa.</span></label>
-<label class="checkrow"><input type="checkbox"><span>Formulário de solicitação de CPRE preenchido.</span></label>
-<label class="checkrow"><input type="checkbox"><span>Laudo de Alto Custo/Especial preenchido.</span></label>
-<label class="checkrow"><input type="checkbox"><span>Exames laboratoriais recentes (até 7 dias).</span></label>
-<label class="checkrow"><input type="checkbox"><span>Laudos/relatórios de imagem (TC e/ou RNM).</span></label>
-<label class="checkrow"><input type="checkbox"><span>TCI preenchido e assinado conforme o formulário.</span></label>
-<label class="checkrow"><input type="checkbox"><span>Solicitação inserida no SISREG.</span></label>
-<label class="checkrow"><input type="checkbox"><span>E-mail enviado à Central de Agendamento com os anexos.</span></label>
-</div><p id="progress" style="color:#61758a;font-size:13px">0 de 8 itens conferidos</p><button class="btn secondary" id="reset" type="button">Limpar checklist</button></section>
-<section class="panel"><h2>📌 Resumo do fluxo</h2><p style="text-align:center;font-weight:800;color:#0b4770">DOCUMENTOS → SISREG → E-MAIL À CENTRAL DE AGENDAMENTO → AGUARDAR AGENDAMENTO</p></section>
-<footer>Material de apoio operacional — CAPACITA NIR / NIR 360 • HEGV</footer></main>
+
+<section class="panel"><h2>🔄 Etapas de referência</h2><div class="steps">
+<div class="step"><h3>Conferência dos documentos</h3><p>Reunir formulários, relatório médico e exames necessários.</p></div>
+<div class="step"><h3>Registro no SISREG</h3><p>Inserir a solicitação no sistema, conforme o fluxo vigente.</p></div>
+<div class="step"><h3>Envio à Central</h3><p>Encaminhar e-mail com a solicitação e todos os documentos anexados.</p></div>
+<div class="step"><h3>Aguardar agendamento</h3><p>Acompanhar o retorno e a confirmação da Central de Agendamento.</p></div>
+</div><p class="note"><strong>Atenção:</strong> o envio do e-mail não significa que o exame já esteja agendado. É necessário aguardar a confirmação.</p></section>
+
+<section class="panel"><h2>✅ Checklist de conferência</h2>
+<div class="checklist-items" id="checklist" role="group" aria-label="Checklist de conferência">
+<label class="check-row"><input type="checkbox"><span>Relatório médico atualizado, com história clínica e justificativa.</span></label>
+<label class="check-row"><input type="checkbox"><span>Formulário de solicitação de CPRE preenchido.</span></label>
+<label class="check-row"><input type="checkbox"><span>Laudo de Alto Custo/Especial preenchido.</span></label>
+<label class="check-row"><input type="checkbox"><span>Exames laboratoriais recentes (até 7 dias).</span></label>
+<label class="check-row"><input type="checkbox"><span>Laudos/relatórios de imagem (TC e/ou RNM).</span></label>
+<label class="check-row"><input type="checkbox"><span>TCI preenchido e assinado conforme o formulário.</span></label>
+<label class="check-row"><input type="checkbox"><span>Solicitação inserida no SISREG.</span></label>
+<label class="check-row"><input type="checkbox"><span>E-mail enviado à Central de Agendamento com todos os anexos.</span></label>
+</div><p class="check-progress" aria-live="polite">0 de 8 itens conferidos</p><button class="check-reset" type="button">Limpar checklist</button></section>
+<footer>Material de apoio operacional — Portal NIR 360<br><strong>JANAINA ROSA</strong> • Gestão, organização, resultados.</footer>
+</main>
 <script>
-const boxes=[...document.querySelectorAll('#checklist input')],progress=document.getElementById('progress');
-function update(){progress.textContent=boxes.filter(x=>x.checked).length+' de '+boxes.length+' itens conferidos'}
-boxes.forEach(x=>x.addEventListener('change',update));
-document.getElementById('reset').addEventListener('click',()=>{boxes.forEach(x=>x.checked=false);update()});
+document.querySelectorAll('.checklist-items').forEach(list=>{
+const boxes=[...list.querySelectorAll('input')],progress=list.parentElement.querySelector('.check-progress'),reset=list.parentElement.querySelector('.check-reset');
+const update=()=>{progress.textContent=boxes.filter(x=>x.checked).length+' de '+boxes.length+' itens conferidos'};
+boxes.forEach(x=>x.addEventListener('change',update));reset.addEventListener('click',()=>{boxes.forEach(x=>x.checked=false);update()});
+});
 </script></body></html>
