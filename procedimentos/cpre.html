@@ -34,7 +34,7 @@ h2{font-size:21px;margin:0 0 12px;color:var(--navy)}h3{font-size:16px;margin:0 0
 .form-preview p{margin:5px 0;color:var(--muted);font-size:13px}
 footer{text-align:center;padding:20px;color:var(--muted);font-size:13px}
 @media(max-width:700px){.grid,.steps{grid-template-columns:1fr}main{padding:0 12px 28px}.panel{padding:16px}.preview{min-height:560px;height:80vh}}
-</style>
+\n.document-preview{border:1px solid #cbd8e1;border-radius:12px;padding:18px;background:#fff;color:#263746;box-shadow:inset 0 0 0 5px #f5f8fa}.doc-head{background:#f0f5f8;border:1px solid #b9c9d4;border-radius:8px;padding:14px;text-align:center;font-weight:800;color:#0b3155;margin-bottom:16px}.document-preview h3{background:#0b3155;color:#fff;padding:8px 10px;border-radius:5px;margin:14px 0 7px}.document-preview p,.document-preview li{font-size:14px;line-height:1.65}.doc-card{background:#e8f3f8;border:1px solid #cbdde7;border-radius:10px;padding:13px;text-align:left}.doc-card strong{color:#0b4770}\n</style>
 <link rel="stylesheet" href="../assets/css/padrao-global.css">
 <link rel="stylesheet" href="../assets/css/procedimentos-padrao.css">
 </head>
@@ -47,31 +47,25 @@ footer{text-align:center;padding:20px;color:var(--muted);font-size:13px}
 <div class="alert">⚠️ A SOLICITAÇÃO NÃO É REALIZADA PELO SER.</div>
 <p><strong>Fluxo correto:</strong> inserir a solicitação no SISREG e encaminhar toda a documentação por e-mail à Central de Agendamento. Após o envio, acompanhar o retorno e aguardar a confirmação do agendamento.</p></section>
 
-<section class="panel"><h2>📌 Acesso rápido aos formulários</h2><p class="small">Os documentos serão apresentados nesta página para facilitar a conferência visual. Os links oficiais precisam ser vinculados para liberar a prévia e a abertura dos arquivos.</p>
-<div class="grid">
-<div class="action"><h3>1. Formulário de solicitação de CPRE</h3><span class="small">Modelo de solicitação do procedimento.</span></div>
-<div class="action"><h3>2. Laudo de Alto Custo/Especial</h3><span class="small">Laudo para solicitação/autorização de procedimento ambulatorial.</span></div>
-<div class="action"><h3>3. Termo de Consentimento Informado (TCI)</h3><span class="small">Documento de ciência e autorização, devidamente preenchido e assinado.</span></div>
-<div class="action"><h3>4. Exames e relatórios complementares</h3><span class="small">Relatório médico, exames laboratoriais recentes e laudos de imagem.</span></div>
+<section class="panel"><h2>📌 Acesso rápido aos documentos</h2><div class="grid">
+<div class="action"><h3>1. Formulário de solicitação de CPRE</h3><p class="small">Dados do paciente, história clínica, exames laboratoriais e imagem.</p><a class="btn secondary" href="#formulario-cpre">Visualizar formulário ↓</a></div>
+<div class="action"><h3>2. Laudo de Alto Custo/Especial</h3><p class="small">Requisição oficial do procedimento ambulatorial.</p><a class="btn secondary" href="#alto-custo">Visualizar formulário ↓</a></div>
+<div class="action"><h3>3. Termo de Consentimento Informado</h3><p class="small">Consentimento para Colangiopancreatografia Endoscópica.</p><a class="btn secondary" href="#tci">Visualizar termo ↓</a></div>
+<div class="action"><h3>4. Infográfico completo</h3><p class="small">Orientação visual do fluxo, documentação e conferência.</p><a class="btn" href="#infografico">Ver infográfico ↓</a></div>
 </div></section>
-
-<section class="panel"><h2>🖼️ Infográfico e formulários — visualização orientada</h2>
-<p class="small">A ideia é reunir o infográfico e as imagens/prévias dos formulários nesta mesma área, na ordem em que o usuário deverá conferir e preencher cada documento.</p>
-<div class="form-preview"><strong>Prévia 1 — Formulário de solicitação de CPRE</strong><p>O formulário aparecerá aqui, incorporado à página, assim que o link oficial for disponibilizado.</p></div>
-<div class="form-preview"><strong>Prévia 2 — Laudo de Alto Custo/Especial</strong><p>O documento aparecerá aqui para leitura e conferência antes de abrir o arquivo original.</p></div>
-<div class="form-preview"><strong>Prévia 3 — Termo de Consentimento Informado</strong><p>O termo aparecerá aqui para orientar o preenchimento e a assinatura.</p></div>
-<div class="note">Se a prévia não carregar por causa das permissões do Drive, o usuário terá um botão para abrir o documento em outra aba.</div>
-</section>
-
-<section class="panel"><h2>📄 Documentação necessária</h2>
-<div class="form-preview"><strong>1. Relatório médico atualizado</strong><p>História clínica resumida, indicação do exame e justificativa médica.</p></div>
-<div class="form-preview"><strong>2. Formulário de solicitação de CPRE</strong><p>Preenchido com os dados do paciente e as informações clínicas necessárias.</p></div>
-<div class="form-preview"><strong>3. Laudo de Alto Custo/Especial</strong><p>Laudo para solicitação/autorização de procedimento ambulatorial de alto custo/especial, devidamente preenchido.</p></div>
-<div class="form-preview"><strong>4. Exames laboratoriais recentes — até 7 dias</strong><p>Hemograma, ureia, creatinina, amilase, lipase, BT, BD/BI, FA, TGO/TGP, Gama GT, TAP/INR, sódio e potássio.</p></div>
-<div class="form-preview"><strong>5. Laudos/relatórios de exames de imagem</strong><p>TC e/ou RNM, conforme avaliação e indicação médica.</p></div>
-<div class="form-preview"><strong>6. Termo de Consentimento Informado (TCI)</strong><p>Preenchido e assinado conforme o formulário, com identificação do paciente, data do exame, testemunha/responsável e médico solicitante.</p></div>
-</section>
-
+<section class="panel" id="infografico"><h2>🖼️ Infográfico — Solicitação de CPRE</h2><p class="small">Guia visual com os documentos obrigatórios, etapas do SISREG e envio à Central de Agendamento.</p><div class="form-preview" style="text-align:center"><div style="font-size:22px;font-weight:800;color:#0b4770">SOLICITAÇÃO DE CPRE</div><p>DOCUMENTOS → SISREG → E-MAIL À CENTRAL DE AGENDAMENTO → AGUARDAR AGENDAMENTO</p><div class="grid"><div class="doc-card"><strong>DOCUMENTAÇÃO</strong><p>Relatório médico • Formulário CPRE • Alto Custo • Exames recentes • Laudos de imagem • TCI</p></div><div class="doc-card"><strong>FLUXO</strong><p>Conferir documentos → Inserir no SISREG → Enviar e-mail → Aguardar confirmação</p></div></div></div></section>
+<section class="panel" id="formulario-cpre"><h2>📄 1. Formulário de solicitação de CPRE</h2><p class="small">Modelo SMS-Rio para pacientes internados. Conferir todos os campos antes do envio.</p>
+<div class="document-preview"><div class="doc-head">SAÚDE PÚBLICA CARIOCA • SOLICITAÇÃO DE CPRE — COLANGIOPANCREATOGRAFIA RETRÓGRADA INTERNADOS</div>
+<h3>I — Dados do paciente</h3><p>Nome • DN • Idade • Peso • IMC • CNS • SISREG • Identidade • CPF • Telefone do paciente/responsável • Hospital de origem • Prontuário • Custodiado? • Contato telefônico do serviço de origem.</p>
+<h3>II — Informações clínicas</h3><p>História clínica resumida com indicação • Prognóstico paliativo • Tumor • Laudos de exames de imagem (TC/RNM).</p>
+<h3>III — Exames laboratoriais recentes (até 7 dias)</h3><p>Hemograma completo • Ureia • Creatinina • Amilase • Lipase • BT • BD/BI • FA • TGO/TGP • Gama GT • TAP/INR • Sódio • Potássio.</p>
+<h3>IV — Cirurgia prévia do trato gastrointestinal</h3><p>Informar se o paciente já foi submetido a cirurgia e descrever qual.</p></div></section>
+<section class="panel" id="alto-custo"><h2>📄 2. Laudo para solicitação/autorização de Alto Custo/Especial</h2><p class="small">Formulário oficial de requisição de procedimento ambulatorial de alto custo/especial.</p>
+<div class="document-preview"><div class="doc-head">LAUDO PARA SOLICITAÇÃO/AUTORIZAÇÃO DE PROCEDIMENTO AMBULATORIAL DE ALTO CUSTO / ESPECIAL</div>
+<h3>Identificação do estabelecimento solicitante</h3><p>Nome do estabelecimento de saúde • CNES.</p><h3>Identificação do paciente</h3><p>Nome • Sexo • Nº do prontuário • CNS • Data de nascimento • Raça/cor • Etnia • Nome da mãe • Telefones • Endereço • Município • UF • CEP.</p><h3>Procedimento solicitado</h3><p>Código e nome do procedimento principal • Quantidade • Procedimentos secundários • Justificativa • Diagnóstico/CID • Observações.</p><h3>Solicitação e autorização</h3><p>Profissional solicitante • Documento/CPF/CNS • Data • Assinatura e carimbo • Dados do profissional autorizador • APAC • Validade • Estabelecimento executante.</p></div></section>
+<section class="panel" id="tci"><h2>📄 3. Termo de Consentimento Informado — CPRE</h2><p class="small">Consentimento Informado para Colangiopancreatografia Endoscópica.</p>
+<div class="document-preview"><div class="doc-head">CONSENTIMENTO INFORMADO PARA COLANGIOPANCREATOGRAFIA ENDOSCÓPICA</div><p>Identificação: nome do paciente • prontuário • data do exame.</p><ol><li>Descrição do procedimento e passagem do aparelho de duodenoscopia pela boca.</li><li>Orientação de jejum absoluto por cerca de 6 horas.</li><li>Informações sobre sedação e anestesia local da garganta.</li><li>Possíveis complicações relacionadas à sedação.</li><li>Objetivos, benefícios e limites do procedimento.</li><li>Possível utilização de bisturi elétrico, cateteres e próteses.</li><li>Riscos possíveis: pancreatite aguda, infecção, sangramento e perfuração.</li><li>Orientação para contato com a equipe médica em caso de dúvidas ou sintomas.</li></ol><p>Declarações de ciência e autorização • Testemunha responsável • Médico solicitante • CRM • Telefone • Data e assinaturas do paciente, testemunha e médico.</p></div>
+<p class="note">As visualizações acima reproduzem os campos e seções dos modelos recebidos para orientar a conferência. Para preenchimento oficial, utilize os formulários institucionais vigentes.</p></section>
 <section class="panel"><h2>🔄 Etapas de referência</h2><div class="steps">
 <div class="step"><h3>Conferência dos documentos</h3><p>Reunir formulários, relatório médico e exames necessários.</p></div>
 <div class="step"><h3>Registro no SISREG</h3><p>Inserir a solicitação no sistema, conforme o fluxo vigente.</p></div>
